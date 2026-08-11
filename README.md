@@ -67,6 +67,16 @@ lua53 compiler.lua input.lua output.lua --debug
 
 The generated file must be executed by a compatible Lua runtime.
 
+## Examples
+
+A complete input/output example is provided in the [examples/](file:///e:/Project/LuaEncrypt/examples) directory:
+- Original source: [input.lua](file:///e:/Project/LuaEncrypt/examples/input.lua)
+- Obfuscated Lua source: [output_source.lua](file:///e:/Project/LuaEncrypt/examples/output_source.lua)
+- Obfuscated binary bytecode: [output_binary.lua](file:///e:/Project/LuaEncrypt/examples/output_binary.lua)
+
+For more information, see the [examples/README.md](file:///e:/Project/LuaEncrypt/examples/README.md).
+
+
 ## GameGuardian usage
 
 1. Copy the repository while preserving its directory structure.
