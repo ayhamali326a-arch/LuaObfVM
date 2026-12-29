@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>مشفّر سكربتات Lua</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>مشفّر Lua / Luau</h1>
+    <p class="sub">يشتغل مباشرة بالمتصفح (JavaScript) — الصق كودك أو ارفع ملف .lua</p>
+
+    <textarea id="input" placeholder="-- الصق كود Lua هنا...&#10;print('Hello World')"></textarea>
+
+    <div class="row">
+      <button id="obfBtn" type="button">تشفير الكود</button>
+      <label class="btn sec" for="fileInput">رفع ملف .lua</label>
+      <input id="fileInput" type="file" accept=".lua,.txt" />
+      <label class="opt">
+        <input type="checkbox" id="useMinify" checked />
+        إزالة التعليقات والمسافات الزايدة
+      </label>
+    </div>
+
+    <textarea id="output" readonly placeholder="الكود المشفّر يطلع هنا..."></textarea>
+
+    <div class="row">
+      <button id="copyBtn" class="blue" type="button">نسخ الكود</button>
+      <button id="downloadBtn" class="sec" type="button">تحميل ملف .lua</button>
+      <button id="clearBtn" class="sec" type="button">مسح الكل</button>
+    </div>
+
+    <div class="status" id="status" aria-live="polite"></div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
