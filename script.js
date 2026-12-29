@@ -102,17 +102,13 @@ function downloadOutput() {
     return;
   }
   const blob = new Blob([outputEl.value], { type: "text/plain;charset=utf-8" });
-  const url = URL.createObjectURL(urlOrEmpty(blob));
+  const url = URL.createObjectURL(blob);
   const a = document.createElement("a");
   a.href = url;
   a.download = "obfuscated.lua";
   a.click();
   URL.revokeObjectURL(url);
   setStatus("تم تحميل obfuscated.lua");
-}
-
-function urlOrEmpty(blob) {
-  return blob;
 }
 
 function clearAll() {
